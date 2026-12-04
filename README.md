@@ -11,7 +11,7 @@ Estudante de Engenharia de Computação. Atualmente conciliando a graduação co
 
 ### 🔬 Projetos de pesquisa em andamento
 
-- **Iniciação Científica** — mineração e análise de dados de mídias sociais, com foco no comportamento de usuários online (análise linguística e detecção de toxicidade em conteúdo textual).
+- **Iniciação Científica** — mineração e análise de dados de mídias sociais, com foco no comportamento de usuários online. [Artigo publicado no WebMedia 2026](https://doi.org/10.5753/webmedia.2026.30749).
 - **AvaliaUFOP — Preparação para o ENADE** — criação de cursos de preparação para o ENADE no Moodle para os três cursos de graduação do ICEA (Engenharia de Computação, Engenharia de Produção e Sistemas de Informação), além do desenvolvimento do site do painel [avaliaufop.github.io](https://avaliaufop.github.io).
 
 ### 🛠️ Tecnologias
