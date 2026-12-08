@@ -32,6 +32,7 @@ Estudante de Engenharia de Computação. Atualmente conciliando a graduação co
 
 | Projeto | Descrição |
 |---|---|
+| 📚 [**Vestibular UEMG**](https://github.com/LucasECota/vestibular) | Plataforma de estudo gamificada para o vestibular da UEMG (React + TypeScript + Supabase), pensada para o celular, com plano de estudos, mais de 900 questões comentadas, revisão espaçada de erros, painel de acompanhamento, testes automatizados e CI/CD. [Vídeo e telas](https://github.com/LucasECota/vestibular#readme). |
 | 📊 [**Painel Enade — ICEA/UFOP**](https://github.com/LucasECota/Painel_Enade_UFOP_Front) | Painel web (React + Vite) com API própria ([Node.js + Express](https://github.com/LucasECota/Painel_Enade_UFOP_Back)) que reúne os resultados do Enade, os cursos de preparação do AvaliaUFOP e o desempenho dos alunos do ICEA. Com testes automatizados, CI no GitHub Actions e anonimização dos dados dos alunos. |
 | 🐾 [**Sistema de Gerenciamento de Petshop**](https://github.com/LucasECota/Sistemas-de-gerenciamento-de-petshop) | Sistema web completo (Node.js + Express + PostgreSQL) para gestão de tutores, pets, agendamentos e vendas, com SQL puro e transações. |
 | 📰 [**Querido Diário Frontend**](https://github.com/LucasECota/querido-diario-frontend) | Contribuição ao projeto open-source Querido Diário, plataforma de busca de diários oficiais brasileiros. |
